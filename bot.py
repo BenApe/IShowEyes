@@ -12,15 +12,16 @@ intents.members = True
 intents.message_content = True
 bot = bridge.Bot(command_prefix="=", intents=intents)
 
+cogs = [
+    "cogs.botcommands",
+    "cogs.speak"
+]
+
+for cog in cogs:
+    bot.load_extension(cog)
+
 @bot.event
 async def on_ready():
-    cogs = [
-        "cogs.ping"
-    ]
-
-    for cog in cogs:
-        bot.load_extension(cog)
-
     print("Bot ready")
 
 bot.run(token)
