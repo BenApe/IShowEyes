@@ -1,2 +1,5 @@
 .env
 /server_corpus
+/__pycache__
+/cogs/__pycache__
+/server_config

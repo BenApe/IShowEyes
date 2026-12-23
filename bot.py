@@ -14,7 +14,8 @@ bot = bridge.Bot(command_prefix="=", intents=intents)
 
 cogs = [
     "cogs.botcommands",
-    "cogs.speak"
+    "cogs.speak",
+    "cogs.settings"
 ]
 
 for cog in cogs:
